@@ -168,8 +168,20 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.11.0</version>
                 <configuration>
+                    <!-- 强制编译编码为 UTF-8 -->
+                    <encoding>UTF-8</encoding>
                     <source>17</source>
                     <target>17</target>
+                </configuration>
+            </plugin>
+
+            <!-- Maven Resources Plugin - 确保资源文件UTF-8编码 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.3.1</version>
+                <configuration>
+                    <encoding>UTF-8</encoding>
                 </configuration>
             </plugin>
 
@@ -240,7 +252,20 @@
                                     <key>java.library.path</key>
                                     <value>sherpa-onnx-v1.12.14-win-x64-jni\lib</value>
                                 </systemProperty>
+                                <systemProperty>
+                                    <key>file.encoding</key>
+                                    <value>UTF-8</value>
+                                </systemProperty>
+                                <systemProperty>
+                                    <key>sun.jnu.encoding</key>
+                                    <value>UTF-8</value>
+                                </systemProperty>
                             </systemProperties>
+                            <jvmArgs>
+                                <jvmArg>-Dfile.encoding=UTF-8</jvmArg>
+                                <jvmArg>-Dsun.jnu.encoding=UTF-8</jvmArg>
+                                <jvmArg>-Dconsole.encoding=UTF-8</jvmArg>
+                            </jvmArgs>
                             <classpathScope>runtime</classpathScope>
                         </configuration>
                     </execution>
@@ -283,7 +308,20 @@
                                        <key>java.library.path</key>
                                        <value>sherpa-onnx-v1.12.14-win-x64-jni\lib</value>
                                    </systemProperty>
+                                   <systemProperty>
+                                       <key>file.encoding</key>
+                                       <value>UTF-8</value>
+                                   </systemProperty>
+                                   <systemProperty>
+                                       <key>sun.jnu.encoding</key>
+                                       <value>UTF-8</value>
+                                   </systemProperty>
                                </systemProperties>
+                               <jvmArgs>
+                                   <jvmArg>-Dfile.encoding=UTF-8</jvmArg>
+                                   <jvmArg>-Dsun.jnu.encoding=UTF-8</jvmArg>
+                                   <jvmArg>-Dconsole.encoding=UTF-8</jvmArg>
+                               </jvmArgs>
                                <classpathScope>runtime</classpathScope>
                            </configuration>
                        </execution>

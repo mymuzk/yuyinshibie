@@ -40906,3 +40906,1287 @@ Caused by: java.lang.UnsatisfiedLinkError: no sherpa-onnx-jni in java.library.pa
 2025-10-14 13:04:27.572 [ForkJoinPool.commonPool-worker-1] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ÊÀ¼ÍÖ®ÃÀ£¬´ºÌì×îÃÀÊÇÀèÃ÷¶«·½£¬Ò»µã¶ùÒ»µã·º·ºÓã¶Ç¶ÇÉ«µÄÌì¿ÕÈ¾ÉÏ½áÎ¢µÄÑãÒ¶£¬Æ®×Åºì×Ïºì×ÏµÄ²ÊÔÆ¡£ÏÄÌì×îÃÀÊÇÒ¹ÍíÃ÷ÁÁµÄÔÂÒ¹£¬¹ÌÈ»ÃÀÆáºÚÆáºÚµÄ°µÒ¹£¬Ò²ÓĞÎŞÊıµÄÓ©»ğ³æôæôæ·ÉÎè¡£¼´Ê¹ÊÇÃÉÃÉÏ¸ÓêµÄÒ¹Íí£¬Ò²ÓĞÒ»Ö»Á½Ö»Ó©»ğ³æÉÁ×ÅëüëÊµÄÎ¢¹âÔÚ·ÉĞĞ£¬ÕâÇé¾°×ÅÊµÃÔÈË¡£ÏÄÌì×îÃÀÊÇ»Æ»èÏ¦ÑôĞ±ÕÕÎ÷É½Ê±£¬¶¯ÈËµÄÊÇµãµã¹éÑ»£¬¼±¼±´Ò´ÒµÄ³¯¿ÕÀï·ÉÈ¥³ÉÈº½á¶ÓµÄ´óÑã£¬ÔÚ¸ß¿ÕÖĞ±ÈÒí¶ø·É£¬¸üÊÇ½ĞÈË¸Ğ¶¯¡£Ï¦ÑôÎ÷³Á£¬Ò¹Ä»½µÁÙ£¬ÄÇ·çÉù³æÃù£¬ÌıÆğÀ´Ò²Óú·¢£¬½ĞÈËĞÄÀï¸Ğµ½ÎÂÅ¯¡£'
 2025-10-14 13:04:27.573 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - Ê¶±ğ½á¹û: ÊÀ¼ÍÖ®ÃÀ£¬´ºÌì×îÃÀÊÇÀèÃ÷¶«·½£¬Ò»µã¶ùÒ»µã·º·ºÓã¶Ç¶ÇÉ«µÄÌì¿ÕÈ¾ÉÏ½áÎ¢µÄÑãÒ¶£¬Æ®×Åºì×Ïºì×ÏµÄ²ÊÔÆ¡£ÏÄÌì×îÃÀÊÇÒ¹ÍíÃ÷ÁÁµÄÔÂÒ¹£¬¹ÌÈ»ÃÀÆáºÚÆáºÚµÄ°µÒ¹£¬Ò²ÓĞÎŞÊıµÄÓ©»ğ³æôæôæ·ÉÎè¡£¼´Ê¹ÊÇÃÉÃÉÏ¸ÓêµÄÒ¹Íí£¬Ò²ÓĞÒ»Ö»Á½Ö»Ó©»ğ³æÉÁ×ÅëüëÊµÄÎ¢¹âÔÚ·ÉĞĞ£¬ÕâÇé¾°×ÅÊµÃÔÈË¡£ÏÄÌì×îÃÀÊÇ»Æ»èÏ¦ÑôĞ±ÕÕÎ÷É½Ê±£¬¶¯ÈËµÄÊÇµãµã¹éÑ»£¬¼±¼±´Ò´ÒµÄ³¯¿ÕÀï·ÉÈ¥³ÉÈº½á¶ÓµÄ´óÑã£¬ÔÚ¸ß¿ÕÖĞ±ÈÒí¶ø·É£¬¸üÊÇ½ĞÈË¸Ğ¶¯¡£Ï¦ÑôÎ÷³Á£¬Ò¹Ä»½µÁÙ£¬ÄÇ·çÉù³æÃù£¬ÌıÆğÀ´Ò²Óú·¢£¬½ĞÈËĞÄÀï¸Ğµ½ÎÂÅ¯¡£ (ÖÃĞÅ¶È: 1.000)
 2025-10-14 13:04:27.967 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - ¼ÇÂ¼µ½Í¨ÓÃÈÕ¼Ç: diary\2025\10\2025-10-14.md
+2025-10-14 16:00:35.021 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ³õÊ¼»¯¿Í»§¶Ë×é¼ş...
+2025-10-14 16:00:35.038 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:00:35.039 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:00:38.868 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - ¹Ù·½±êµã·ûºÅÄ£ĞÍ(int8Á¿»¯)¼ÓÔØ³É¹¦: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:00:38.870 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:00:38.870 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ÓïÒôÊ¶±ğÆ÷³õÊ¼»¯Íê³É
+2025-10-14 16:00:38.890 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ÒôÆµ´¦ÀíÆ÷³õÊ¼»¯Íê³É
+2025-10-14 16:00:38.897 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - ÈÈ´Ê¼ÓÔØÍê³É£¬ÖĞÎÄÈÈ´Ê: 0, Ó¢ÎÄÈÈ´Ê: 0
+2025-10-14 16:00:38.898 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ÈÈ´Ê´¦ÀíÆ÷³õÊ¼»¯Íê³É
+2025-10-14 16:00:38.900 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ÎÄ±¾¸ñÊ½»¯Æ÷³õÊ¼»¯Íê³É
+2025-10-14 16:00:38.904 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - ¼ÓÔØ¹Ø¼ü´ÊÍê³É£¬¹² 3 ¸ö
+2025-10-14 16:00:38.906 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ÈÕ¼Ç¹ÜÀíÆ÷³õÊ¼»¯Íê³É
+2025-10-14 16:00:38.906 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ËùÓĞ×é¼ş³õÊ¼»¯Íê³É
+2025-10-14 16:00:39.500 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - È«¾Ö¿ì½İ¼ü×¢²áÍê³É£¬¿ì½İ¼ü: CAPS_LOCK
+2025-10-14 16:00:39.501 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ¶ÀÁ¢¿Í»§¶ËÆô¶¯³É¹¦
+2025-10-14 16:00:58.796 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:00:58.797 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ¿ªÊ¼Á¬ĞøÂ¼Òô
+2025-10-14 16:00:59.117 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:00:59.170 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:00:59.172 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:00:59.172 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:00:59.196 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:00:59.197 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:00:59.197 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:00.013 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001342, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.015 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001514, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.017 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001392, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.041 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001484, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.042 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001550, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.043 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001487, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.066 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001538, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.067 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001415, ãĞÖµ=0.00100000
+2025-10-14 16:01:00.068 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001406, ãĞÖµ=0.00100000
+2025-10-14 16:01:01.538 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - »ñÈ¡ËùÓĞÒôÆµÊı¾İ: 0 ×Ö½Ú (0 Ñù±¾)
+2025-10-14 16:01:01.538 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - »ñÈ¡×îÖÕÒôÆµÊı¾İ: 0 ×Ö½Ú
+2025-10-14 16:01:01.580 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop ended
+2025-10-14 16:01:01.580 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Stopped continuous recording
+2025-10-14 16:01:01.580 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - Í£Ö¹Â¼Òô
+2025-10-14 16:01:05.123 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:01:05.124 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ¿ªÊ¼Á¬ĞøÂ¼Òô
+2025-10-14 16:01:05.194 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:01:05.246 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:05.247 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:05.247 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:05.280 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:05.281 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:05.283 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:06.252 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00109956, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.252 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866252
+2025-10-14 16:01:06.274 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00136791, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.275 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866275
+2025-10-14 16:01:06.276 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00157486, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.276 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866276
+2025-10-14 16:01:06.276 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00212966, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.276 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866276
+2025-10-14 16:01:06.310 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00362795, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.311 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866311
+2025-10-14 16:01:06.311 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00261208, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.311 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866311
+2025-10-14 16:01:06.312 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00151116, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.312 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866312
+2025-10-14 16:01:06.334 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00108577, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.335 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866335
+2025-10-14 16:01:06.427 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00119919, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.428 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866428
+2025-10-14 16:01:06.452 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00165566, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.453 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866453
+2025-10-14 16:01:06.454 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00181817, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.454 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866454
+2025-10-14 16:01:06.456 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00191646, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.456 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866456
+2025-10-14 16:01:06.499 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00125569, ãĞÖµ=0.00100000
+2025-10-14 16:01:06.500 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428866500
+2025-10-14 16:01:06.909 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - »ñÈ¡ËùÓĞÒôÆµÊı¾İ: 0 ×Ö½Ú (0 Ñù±¾)
+2025-10-14 16:01:06.909 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - »ñÈ¡×îÖÕÒôÆµÊı¾İ: 0 ×Ö½Ú
+2025-10-14 16:01:06.954 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop ended
+2025-10-14 16:01:06.954 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Stopped continuous recording
+2025-10-14 16:01:06.954 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - Í£Ö¹Â¼Òô
+2025-10-14 16:01:09.977 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:01:09.978 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - ¿ªÊ¼Á¬ĞøÂ¼Òô
+2025-10-14 16:01:10.055 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:01:10.109 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:10.109 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:10.110 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:10.133 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:10.135 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:10.135 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.1s, ÓĞÉùÒô=false
+2025-10-14 16:01:11.423 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00124147, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.424 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871424
+2025-10-14 16:01:11.425 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00146548, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.425 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871425
+2025-10-14 16:01:11.448 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00154503, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.448 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871448
+2025-10-14 16:01:11.450 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00153274, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.450 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871450
+2025-10-14 16:01:11.451 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00178826, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.451 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871451
+2025-10-14 16:01:11.474 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00161483, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.474 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871474
+2025-10-14 16:01:11.474 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00141045, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.474 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871474
+2025-10-14 16:01:11.475 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00152544, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.475 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871475
+2025-10-14 16:01:11.508 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00136213, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.510 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871510
+2025-10-14 16:01:11.511 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00172447, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.511 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871511
+2025-10-14 16:01:11.512 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00222683, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.512 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871512
+2025-10-14 16:01:11.535 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00214156, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.536 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871536
+2025-10-14 16:01:11.536 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00248705, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.537 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871537
+2025-10-14 16:01:11.538 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00246158, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.538 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871538
+2025-10-14 16:01:11.569 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00204303, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.570 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871570
+2025-10-14 16:01:11.571 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00170124, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.572 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871572
+2025-10-14 16:01:11.572 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00157388, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.573 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871573
+2025-10-14 16:01:11.605 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00116189, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.606 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871606
+2025-10-14 16:01:11.607 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00111627, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.607 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871607
+2025-10-14 16:01:11.698 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00166845, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.698 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871698
+2025-10-14 16:01:11.724 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00179182, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.724 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871724
+2025-10-14 16:01:11.726 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00247985, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.727 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871727
+2025-10-14 16:01:11.727 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00142171, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.728 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871728
+2025-10-14 16:01:11.752 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00175085, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.752 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871752
+2025-10-14 16:01:11.753 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00170102, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.753 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871753
+2025-10-14 16:01:11.755 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00142610, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.755 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871755
+2025-10-14 16:01:11.787 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00113779, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.788 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871788
+2025-10-14 16:01:11.789 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00127295, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.789 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871789
+2025-10-14 16:01:11.789 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00161473, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.789 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871789
+2025-10-14 16:01:11.812 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00147998, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.813 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871813
+2025-10-14 16:01:11.813 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00119941, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.814 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871814
+2025-10-14 16:01:11.815 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00150768, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.815 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871815
+2025-10-14 16:01:11.858 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00116214, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.859 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871859
+2025-10-14 16:01:11.861 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00123219, ãĞÖµ=0.00100000
+2025-10-14 16:01:11.861 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428871861
+2025-10-14 16:01:12.667 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¥·¢ÒôÆµ´¦Àí: hasSound=true, silenceDuration=806ms, segmentDuration=2612ms
+2025-10-14 16:01:12.668 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¦ÀíÒôÆµÆ¬¶Î: 247024 ×Ö½Ú, Ê±³¤: 2.61Ãë, ¾²ÒôÊ±³¤: 0.81Ãë
+2025-10-14 16:01:12.669 [Thread-9] INFO  c.capswriter.client.StandaloneClient - ´¦ÀíÒôÆµÆ¬¶Î: 247024 ×Ö½Ú
+2025-10-14 16:01:12.688 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 247024 bytes audio data
+2025-10-14 16:01:12.688 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:01:12.689 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.690 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.697 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 247024 bytes -> 82340 bytes
+2025-10-14 16:01:12.699 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 41170 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:01:12.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.702 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.704 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.706 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=41170
+2025-10-14 16:01:12.726 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.727 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.728 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.761 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.762 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.763 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:12.905 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - ¹Ù·½±êµã·ûºÅ´¦Àí: 'ÄãºÃ' -> 'ÄãºÃ¡£'
+2025-10-14 16:01:12.906 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'ÄãºÃ¡£'
+2025-10-14 16:01:12.906 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ÄãºÃ¡£'
+2025-10-14 16:01:12.907 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - Ê¶±ğ½á¹û: ÄãºÃ¡£ (ÖÃĞÅ¶È: 1.000)
+2025-10-14 16:01:13.090 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - ¼ÇÂ¼µ½Í¨ÓÃÈÕ¼Ç: diary\2025\10\2025-10-14.md
+2025-10-14 16:01:16.253 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00388197, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.255 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876255
+2025-10-14 16:01:16.287 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00464459, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.287 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876287
+2025-10-14 16:01:16.288 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00670244, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.288 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876288
+2025-10-14 16:01:16.290 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00912970, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.290 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876290
+2025-10-14 16:01:16.313 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00870254, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.313 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876313
+2025-10-14 16:01:16.314 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00466145, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.314 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876314
+2025-10-14 16:01:16.316 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00363681, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.316 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876316
+2025-10-14 16:01:16.360 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00203815, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.360 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876360
+2025-10-14 16:01:16.606 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00608283, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.606 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876606
+2025-10-14 16:01:16.606 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00350579, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.606 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876606
+2025-10-14 16:01:16.607 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00762714, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.607 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876607
+2025-10-14 16:01:16.641 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00941872, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.641 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876641
+2025-10-14 16:01:16.641 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00458566, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.641 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876641
+2025-10-14 16:01:16.642 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00580653, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.642 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876642
+2025-10-14 16:01:16.665 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00335151, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.666 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876666
+2025-10-14 16:01:16.667 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00495758, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.668 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876668
+2025-10-14 16:01:16.668 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00826494, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.669 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876669
+2025-10-14 16:01:16.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.01122598, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.702 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876701
+2025-10-14 16:01:16.702 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00982282, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.702 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876702
+2025-10-14 16:01:16.703 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00663057, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.704 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876704
+2025-10-14 16:01:16.726 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00815824, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.726 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876726
+2025-10-14 16:01:16.727 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00920198, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.727 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876727
+2025-10-14 16:01:16.727 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00577644, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.728 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876728
+2025-10-14 16:01:16.760 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00437307, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.760 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876760
+2025-10-14 16:01:16.761 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00357492, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.761 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876761
+2025-10-14 16:01:16.763 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00274889, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.764 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876764
+2025-10-14 16:01:16.786 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00332735, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.795 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876795
+2025-10-14 16:01:16.795 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00275516, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.795 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876795
+2025-10-14 16:01:16.796 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00153798, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.796 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876796
+2025-10-14 16:01:16.819 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00125450, ãĞÖµ=0.00100000
+2025-10-14 16:01:16.820 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428876820
+2025-10-14 16:01:17.356 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00788546, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.356 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877356
+2025-10-14 16:01:17.357 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00943764, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.357 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877357
+2025-10-14 16:01:17.392 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00813235, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.392 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877392
+2025-10-14 16:01:17.393 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00533389, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.393 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877393
+2025-10-14 16:01:17.393 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00162899, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.393 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877393
+2025-10-14 16:01:17.416 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00154472, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.416 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877416
+2025-10-14 16:01:17.418 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00146588, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.418 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877418
+2025-10-14 16:01:17.441 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00159244, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.441 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877441
+2025-10-14 16:01:17.443 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00390292, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.443 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877443
+2025-10-14 16:01:17.476 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00348394, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.476 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877476
+2025-10-14 16:01:17.477 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00475266, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.477 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877477
+2025-10-14 16:01:17.477 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00266912, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.478 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877478
+2025-10-14 16:01:17.510 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00168501, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.511 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877511
+2025-10-14 16:01:17.511 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00123150, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.511 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877511
+2025-10-14 16:01:17.671 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00133058, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.671 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877671
+2025-10-14 16:01:17.694 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00180380, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.695 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877695
+2025-10-14 16:01:17.696 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00396060, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.696 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877696
+2025-10-14 16:01:17.696 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00512654, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.697 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877697
+2025-10-14 16:01:17.729 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00695546, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.730 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877730
+2025-10-14 16:01:17.730 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00562516, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.730 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877730
+2025-10-14 16:01:17.730 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00464015, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.730 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877730
+2025-10-14 16:01:17.753 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00448244, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.754 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877754
+2025-10-14 16:01:17.754 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00449148, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.754 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877754
+2025-10-14 16:01:17.755 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00682037, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.755 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877755
+2025-10-14 16:01:17.790 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.01056445, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.790 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877790
+2025-10-14 16:01:17.792 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.01233963, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.792 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877792
+2025-10-14 16:01:17.793 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.01234806, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.794 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877794
+2025-10-14 16:01:17.815 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00677780, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.816 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877816
+2025-10-14 16:01:17.816 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00809324, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.817 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877817
+2025-10-14 16:01:17.817 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00717373, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.818 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877818
+2025-10-14 16:01:17.851 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00389631, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.851 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877851
+2025-10-14 16:01:17.853 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00301272, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.853 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877853
+2025-10-14 16:01:17.853 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00248774, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.853 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877853
+2025-10-14 16:01:17.885 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00188467, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.885 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877885
+2025-10-14 16:01:17.887 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00114318, ãĞÖµ=0.00100000
+2025-10-14 16:01:17.887 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428877887
+2025-10-14 16:01:18.699 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¥·¢ÒôÆµ´¦Àí: hasSound=true, silenceDuration=812ms, segmentDuration=6032ms
+2025-10-14 16:01:18.699 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¦ÀíÒôÆµÆ¬¶Î: 579000 ×Ö½Ú, Ê±³¤: 6.03Ãë, ¾²ÒôÊ±³¤: 0.81Ãë
+2025-10-14 16:01:18.699 [Thread-9] INFO  c.capswriter.client.StandaloneClient - ´¦ÀíÒôÆµÆ¬¶Î: 579000 ×Ö½Ú
+2025-10-14 16:01:18.699 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 579000 bytes audio data
+2025-10-14 16:01:18.700 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:01:18.700 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.707 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 579000 bytes -> 193000 bytes
+2025-10-14 16:01:18.711 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 96500 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:01:18.719 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=96500
+2025-10-14 16:01:18.724 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.726 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.726 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.760 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.761 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.761 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.783 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.784 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.784 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:18.959 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - ¹Ù·½±êµã·ûºÅ´¦Àí: 'àÅ' -> 'àÅ¡£'
+2025-10-14 16:01:18.960 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'àÅ¡£'
+2025-10-14 16:01:18.960 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'àÅ¡£'
+2025-10-14 16:01:18.960 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - Ê¶±ğ½á¹û: àÅ¡£ (ÖÃĞÅ¶È: 1.000)
+2025-10-14 16:01:19.089 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - ¼ÇÂ¼µ½Í¨ÓÃÈÕ¼Ç: diary\2025\10\2025-10-14.md
+2025-10-14 16:01:19.477 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00114685, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.479 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879479
+2025-10-14 16:01:19.501 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00184847, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.501 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879501
+2025-10-14 16:01:19.502 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00259860, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.502 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879502
+2025-10-14 16:01:19.506 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00237679, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.519 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879519
+2025-10-14 16:01:19.532 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00248010, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.532 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879532
+2025-10-14 16:01:19.533 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00641772, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.533 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879533
+2025-10-14 16:01:19.533 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00405427, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.533 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879533
+2025-10-14 16:01:19.565 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00237883, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.565 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879565
+2025-10-14 16:01:19.566 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00264854, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.566 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879566
+2025-10-14 16:01:19.566 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00204871, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.566 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879566
+2025-10-14 16:01:19.613 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00308388, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.613 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879613
+2025-10-14 16:01:19.613 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00316920, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.613 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879613
+2025-10-14 16:01:19.614 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00295211, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.614 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879614
+2025-10-14 16:01:19.637 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00349850, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.638 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879638
+2025-10-14 16:01:19.638 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00247330, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.638 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879638
+2025-10-14 16:01:19.639 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00325881, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.639 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879639
+2025-10-14 16:01:19.661 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00195896, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.661 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879661
+2025-10-14 16:01:19.661 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00157380, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.662 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879662
+2025-10-14 16:01:19.662 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00183370, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.662 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879662
+2025-10-14 16:01:19.695 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00152222, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.695 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879695
+2025-10-14 16:01:19.695 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00122877, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.695 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879695
+2025-10-14 16:01:19.695 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00156297, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.696 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879696
+2025-10-14 16:01:19.729 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00140661, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.729 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879729
+2025-10-14 16:01:19.729 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00123988, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.729 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879729
+2025-10-14 16:01:19.751 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00218431, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.751 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879751
+2025-10-14 16:01:19.784 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00140637, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.784 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879784
+2025-10-14 16:01:19.785 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00253519, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.785 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879785
+2025-10-14 16:01:19.786 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00152910, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.786 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879786
+2025-10-14 16:01:19.820 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00145653, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.820 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879820
+2025-10-14 16:01:19.821 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00102219, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.821 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879821
+2025-10-14 16:01:19.976 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00117846, ãĞÖµ=0.00100000
+2025-10-14 16:01:19.976 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428879976
+2025-10-14 16:01:20.012 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00139560, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.012 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880012
+2025-10-14 16:01:20.013 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00603820, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.013 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880013
+2025-10-14 16:01:20.014 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.01014181, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.015 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880015
+2025-10-14 16:01:20.036 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00626205, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.036 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880036
+2025-10-14 16:01:20.036 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00467234, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.038 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880038
+2025-10-14 16:01:20.038 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00365692, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.038 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880038
+2025-10-14 16:01:20.069 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00449248, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.070 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880070
+2025-10-14 16:01:20.070 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00404502, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.070 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880070
+2025-10-14 16:01:20.071 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00464774, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.071 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880071
+2025-10-14 16:01:20.104 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00473249, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.105 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880105
+2025-10-14 16:01:20.105 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00477468, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.105 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880105
+2025-10-14 16:01:20.105 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00346227, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.106 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880106
+2025-10-14 16:01:20.141 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00297077, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.141 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880141
+2025-10-14 16:01:20.142 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00160907, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.142 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880142
+2025-10-14 16:01:20.142 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00108202, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.143 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880142
+2025-10-14 16:01:20.165 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00157918, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.165 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880165
+2025-10-14 16:01:20.166 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00163789, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.166 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880166
+2025-10-14 16:01:20.166 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00122881, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.166 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880166
+2025-10-14 16:01:20.861 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ¼ì²âµ½ÉùÒô: ÄÜÁ¿=0.00175131, ãĞÖµ=0.00100000
+2025-10-14 16:01:20.861 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¸üĞÂÉùÒôÊ±¼ä: 1760428880861
+2025-10-14 16:01:21.664 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¥·¢ÒôÆµ´¦Àí: hasSound=true, silenceDuration=803ms, segmentDuration=2965ms
+2025-10-14 16:01:21.665 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? ´¦ÀíÒôÆµÆ¬¶Î: 285000 ×Ö½Ú, Ê±³¤: 2.97Ãë, ¾²ÒôÊ±³¤: 0.80Ãë
+2025-10-14 16:01:21.665 [Thread-9] INFO  c.capswriter.client.StandaloneClient - ´¦ÀíÒôÆµÆ¬¶Î: 285000 ×Ö½Ú
+2025-10-14 16:01:21.665 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 285000 bytes audio data
+2025-10-14 16:01:21.666 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:01:21.666 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.667 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.668 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 285000 bytes -> 95000 bytes
+2025-10-14 16:01:21.670 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 47500 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:01:21.675 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=47500
+2025-10-14 16:01:21.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.702 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.705 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.0s, ¾²ÒôÊ±³¤=0.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.728 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.728 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.729 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.762 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.763 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.763 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=0.1s, ¾²ÒôÊ±³¤=0.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:21.861 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: ''
+2025-10-14 16:01:30.010 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001471, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001555, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001500, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001484, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001427, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.035 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001385, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.067 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001508, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001362, ãĞÖµ=0.00100000
+2025-10-14 16:01:30.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001487, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001544, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.013 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001477, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.014 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001480, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.035 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001415, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.036 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001421, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.037 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001519, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.070 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001427, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.071 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001446, ãĞÖµ=0.00100000
+2025-10-14 16:01:40.071 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001545, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.010 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001477, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001440, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001282, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001544, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001328, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001493, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.069 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001526, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.070 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001526, ãĞÖµ=0.00100000
+2025-10-14 16:01:50.071 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001507, ãĞÖµ=0.00100000
+2025-10-14 16:01:51.671 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.673 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.675 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.699 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.701 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.0s, ¾²ÒôÊ±³¤=30.8s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.727 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.1s, ¾²ÒôÊ±³¤=30.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.728 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.1s, ¾²ÒôÊ±³¤=30.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.729 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.1s, ¾²ÒôÊ±³¤=30.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.762 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.1s, ¾²ÒôÊ±³¤=30.9s, ÓĞÉùÒô=false
+2025-10-14 16:01:51.763 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=30.1s, ¾²ÒôÊ±³¤=30.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:00.010 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001369, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001421, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001513, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.033 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001434, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.033 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001434, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001519, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001514, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.069 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001514, ãĞÖµ=0.00100000
+2025-10-14 16:02:00.069 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001433, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.012 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001538, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.014 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001321, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.014 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001493, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.036 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001544, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.037 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001496, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.037 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001532, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.071 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001421, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.072 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001349, ãĞÖµ=0.00100000
+2025-10-14 16:02:10.073 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001500, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.009 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001434, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.010 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001471, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.011 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001513, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.033 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001508, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.033 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001496, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001392, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001415, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.069 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001520, ãĞÖµ=0.00100000
+2025-10-14 16:02:20.070 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001371, ãĞÖµ=0.00100000
+2025-10-14 16:02:21.664 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.0s, ¾²ÒôÊ±³¤=60.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.664 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.0s, ¾²ÒôÊ±³¤=60.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.697 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.0s, ¾²ÒôÊ±³¤=60.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.697 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.0s, ¾²ÒôÊ±³¤=60.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.698 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.0s, ¾²ÒôÊ±³¤=60.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.732 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.733 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.733 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.754 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.754 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:21.755 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=60.1s, ¾²ÒôÊ±³¤=60.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:30.006 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001555, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.007 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001526, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.008 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001539, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.032 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001434, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.033 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001315, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.034 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001539, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.067 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001335, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001496, ãĞÖµ=0.00100000
+2025-10-14 16:02:30.068 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001551, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.007 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001496, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.008 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001502, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.008 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001392, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.040 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001415, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.042 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001484, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.042 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001433, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.066 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001465, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.067 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001550, ãĞÖµ=0.00100000
+2025-10-14 16:02:40.067 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001460, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.003 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001520, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.003 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001526, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.003 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001519, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.037 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001446, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.038 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001315, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.039 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001558, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.061 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001328, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.061 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001490, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.062 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001558, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.094 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001508, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.095 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001477, ãĞÖµ=0.00100000
+2025-10-14 16:02:50.097 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001433, ãĞÖµ=0.00100000
+2025-10-14 16:02:51.671 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.672 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.672 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.695 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.697 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.698 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.0s, ¾²ÒôÊ±³¤=90.8s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.722 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.722 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.722 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.755 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.756 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:02:51.756 [Thread-9] INFO  com.capswriter.audio.AudioProcessor - ? Â¼Òô×´Ì¬: ×ÜÊ±³¤=90.1s, ¾²ÒôÊ±³¤=90.9s, ÓĞÉùÒô=false
+2025-10-14 16:03:00.007 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001508, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.007 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001465, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.008 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001392, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.041 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001415, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.042 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001484, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.043 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001493, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.065 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001453, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.066 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001544, ãĞÖµ=0.00100000
+2025-10-14 16:03:00.067 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001467, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.004 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001421, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.005 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001335, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.005 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001545, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.038 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001342, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.038 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001459, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.039 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001570, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.063 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001502, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.064 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001514, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.064 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001426, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.097 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001375, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.098 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001490, ãĞÖµ=0.00100000
+2025-10-14 16:03:10.099 [Thread-9] DEBUG com.capswriter.audio.AudioProcessor - ? ¾²Òô×´Ì¬: ÄÜÁ¿=0.00001371, ãĞÖµ=0.00100000
+2025-10-14 16:03:42.024 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åˆå§‹åŒ–å®¢æˆ·ç«¯ç»„ä»¶...
+2025-10-14 16:03:42.027 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:03:42.027 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:03:46.174 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·æ¨¡å‹(int8é‡åŒ–)åŠ è½½æˆåŠŸ: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:03:46.176 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:03:46.176 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯­éŸ³è¯†åˆ«å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.177 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - éŸ³é¢‘å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.182 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - çƒ­è¯åŠ è½½å®Œæˆï¼Œä¸­æ–‡çƒ­è¯: 0, è‹±æ–‡çƒ­è¯: 0
+2025-10-14 16:03:46.184 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - çƒ­è¯å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.184 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ–‡æœ¬æ ¼å¼åŒ–å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.187 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - åŠ è½½å…³é”®è¯å®Œæˆï¼Œå…± 3 ä¸ª
+2025-10-14 16:03:46.187 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ—¥è®°ç®¡ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.187 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ‰€æœ‰ç»„ä»¶åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:03:46.805 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å…¨å±€å¿«æ·é”®æ³¨å†Œå®Œæˆï¼Œå¿«æ·é”®: CAPS_LOCK
+2025-10-14 16:03:46.805 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ç‹¬ç«‹å®¢æˆ·ç«¯å¯åŠ¨æˆåŠŸ
+2025-10-14 16:03:49.734 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:03:49.734 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å¼€å§‹è¿ç»­å½•éŸ³
+2025-10-14 16:03:50.073 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:03:50.128 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:50.129 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:50.130 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:50.152 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:50.153 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:50.154 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:55.871 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - è·å–æ‰€æœ‰éŸ³é¢‘æ•°æ®: 0 å­—èŠ‚ (0 æ ·æœ¬)
+2025-10-14 16:03:55.871 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è·å–æœ€ç»ˆéŸ³é¢‘æ•°æ®: 0 å­—èŠ‚
+2025-10-14 16:03:55.918 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop ended
+2025-10-14 16:03:55.919 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Stopped continuous recording
+2025-10-14 16:03:55.919 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åœæ­¢å½•éŸ³
+2025-10-14 16:03:58.835 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:03:58.836 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å¼€å§‹è¿ç»­å½•éŸ³
+2025-10-14 16:03:58.906 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:03:58.959 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:58.960 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:58.961 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:58.985 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:58.986 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:03:58.988 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:00.027 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001722, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.028 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001646, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.028 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001769, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.051 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001874, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.052 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001809, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.054 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001791, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.076 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001950, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.077 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00002237, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.078 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00002455, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.359 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00150386, é˜ˆå€¼=0.00100000
+2025-10-14 16:04:00.361 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429040361
+2025-10-14 16:04:01.173 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ¯ è§¦å‘éŸ³é¢‘å¤„ç†: hasSound=true, silenceDuration=812ms, segmentDuration=2267ms
+2025-10-14 16:04:01.174 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸµ å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 214024 å­—èŠ‚, æ—¶é•¿: 2.27ç§’, é™éŸ³æ—¶é•¿: 0.81ç§’
+2025-10-14 16:04:01.175 [Thread-8] INFO  c.capswriter.client.StandaloneClient - å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 214024 å­—èŠ‚
+2025-10-14 16:04:01.178 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 214024 bytes audio data
+2025-10-14 16:04:01.178 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:04:01.178 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.180 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.187 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 214024 bytes -> 71340 bytes
+2025-10-14 16:04:01.188 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 35670 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:04:01.190 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=35670
+2025-10-14 16:04:01.213 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.216 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.217 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.241 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.243 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.245 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.267 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.269 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.271 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:04:01.316 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·å¤„ç†: 'ä½ å¥½' -> 'ä½ å¥½ã€‚'
+2025-10-14 16:04:01.317 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'ä½ å¥½ã€‚'
+2025-10-14 16:04:01.318 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ä½ å¥½ã€‚'
+2025-10-14 16:04:01.326 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯†åˆ«ç»“æœ: ä½ å¥½ã€‚ (ç½®ä¿¡åº¦: 1.000)
+2025-10-14 16:04:01.640 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - è®°å½•åˆ°é€šç”¨æ—¥è®°: diary\2025\10\2025-10-14.md
+2025-10-14 16:04:05.028 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - è·å–æ‰€æœ‰éŸ³é¢‘æ•°æ®: 0 å­—èŠ‚ (0 æ ·æœ¬)
+2025-10-14 16:04:05.028 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è·å–æœ€ç»ˆéŸ³é¢‘æ•°æ®: 0 å­—èŠ‚
+2025-10-14 16:04:05.073 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop ended
+2025-10-14 16:04:05.073 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Stopped continuous recording
+2025-10-14 16:04:05.073 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åœæ­¢å½•éŸ³
+2025-10-14 16:06:51.386 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åˆå§‹åŒ–å®¢æˆ·ç«¯ç»„ä»¶...
+2025-10-14 16:06:51.389 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:06:51.389 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:06:55.886 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·æ¨¡å‹(int8é‡åŒ–)åŠ è½½æˆåŠŸ: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:06:55.888 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:06:55.888 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯­éŸ³è¯†åˆ«å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:55.890 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - éŸ³é¢‘å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:55.895 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - çƒ­è¯åŠ è½½å®Œæˆï¼Œä¸­æ–‡çƒ­è¯: 0, è‹±æ–‡çƒ­è¯: 0
+2025-10-14 16:06:55.896 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - çƒ­è¯å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:55.897 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ–‡æœ¬æ ¼å¼åŒ–å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:55.899 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - åŠ è½½å…³é”®è¯å®Œæˆï¼Œå…± 3 ä¸ª
+2025-10-14 16:06:55.900 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ—¥è®°ç®¡ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:55.900 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ‰€æœ‰ç»„ä»¶åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:06:56.604 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å…¨å±€å¿«æ·é”®æ³¨å†Œå®Œæˆï¼Œå¿«æ·é”®: CAPS_LOCK
+2025-10-14 16:06:56.604 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ç‹¬ç«‹å®¢æˆ·ç«¯å¯åŠ¨æˆåŠŸ
+2025-10-14 16:07:59.494 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åˆå§‹åŒ–å®¢æˆ·ç«¯ç»„ä»¶...
+2025-10-14 16:07:59.510 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:07:59.510 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:08:03.932 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·æ¨¡å‹(int8é‡åŒ–)åŠ è½½æˆåŠŸ: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:08:03.934 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:08:03.934 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯­éŸ³è¯†åˆ«å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:03.953 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - éŸ³é¢‘å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:03.959 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - çƒ­è¯åŠ è½½å®Œæˆï¼Œä¸­æ–‡çƒ­è¯: 0, è‹±æ–‡çƒ­è¯: 0
+2025-10-14 16:08:03.959 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - çƒ­è¯å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:03.961 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ–‡æœ¬æ ¼å¼åŒ–å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:03.963 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - åŠ è½½å…³é”®è¯å®Œæˆï¼Œå…± 3 ä¸ª
+2025-10-14 16:08:03.964 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ—¥è®°ç®¡ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:03.965 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ‰€æœ‰ç»„ä»¶åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:08:04.865 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å…¨å±€å¿«æ·é”®æ³¨å†Œå®Œæˆï¼Œå¿«æ·é”®: CAPS_LOCK
+2025-10-14 16:08:04.865 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ç‹¬ç«‹å®¢æˆ·ç«¯å¯åŠ¨æˆåŠŸ
+2025-10-14 16:10:23.880 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åˆå§‹åŒ–å®¢æˆ·ç«¯ç»„ä»¶...
+2025-10-14 16:10:23.897 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:10:23.897 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:10:28.016 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·æ¨¡å‹(int8é‡åŒ–)åŠ è½½æˆåŠŸ: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:10:28.017 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:10:28.018 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯­éŸ³è¯†åˆ«å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.036 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - éŸ³é¢‘å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.040 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - çƒ­è¯åŠ è½½å®Œæˆï¼Œä¸­æ–‡çƒ­è¯: 0, è‹±æ–‡çƒ­è¯: 0
+2025-10-14 16:10:28.041 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - çƒ­è¯å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.043 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ–‡æœ¬æ ¼å¼åŒ–å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.046 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - åŠ è½½å…³é”®è¯å®Œæˆï¼Œå…± 3 ä¸ª
+2025-10-14 16:10:28.048 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ—¥è®°ç®¡ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.048 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ‰€æœ‰ç»„ä»¶åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:10:28.710 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å…¨å±€å¿«æ·é”®æ³¨å†Œå®Œæˆï¼Œå¿«æ·é”®: CAPS_LOCK
+2025-10-14 16:10:28.711 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ç‹¬ç«‹å®¢æˆ·ç«¯å¯åŠ¨æˆåŠŸ
+2025-10-14 16:15:04.815 [JavaFX Application Thread] INFO  com.capswriter.ui.UIUtils - åˆå§‹åŒ–JavaFXä¸­æ–‡å­—ä½“æ”¯æŒ...
+2025-10-14 16:15:04.866 [JavaFX Application Thread] INFO  com.capswriter.ui.UIUtils - âœ“ æˆåŠŸåŠ è½½ä¸­æ–‡å­—ä½“: Microsoft YaHei
+2025-10-14 16:15:04.870 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - JavaFXä¸­æ–‡å­—ä½“åˆå§‹åŒ–å®Œæˆ: Microsoft YaHei
+2025-10-14 16:15:04.870 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åˆå§‹åŒ–å®¢æˆ·ç«¯ç»„ä»¶...
+2025-10-14 16:15:04.871 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Initializing SherpaOnnxRecognizer...
+2025-10-14 16:15:04.871 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - Native libraries will be loaded by sherpa-onnx automatically
+2025-10-14 16:15:09.151 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·æ¨¡å‹(int8é‡åŒ–)åŠ è½½æˆåŠŸ: models\sherpa-onnx-punct-ct-transformer-zh-en-vocab272727-2024-04-12-int8\model.int8.onnx
+2025-10-14 16:15:09.152 [JavaFX Application Thread] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer initialization completed
+2025-10-14 16:15:09.152 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯­éŸ³è¯†åˆ«å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.155 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - éŸ³é¢‘å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.160 [JavaFX Application Thread] INFO  c.c.text.EnhancedHotWordProcessor - çƒ­è¯åŠ è½½å®Œæˆï¼Œä¸­æ–‡çƒ­è¯: 0, è‹±æ–‡çƒ­è¯: 0
+2025-10-14 16:15:09.161 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - çƒ­è¯å¤„ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.163 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ–‡æœ¬æ ¼å¼åŒ–å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.164 [JavaFX Application Thread] INFO  com.capswriter.diary.DiaryManager - åŠ è½½å…³é”®è¯å®Œæˆï¼Œå…± 3 ä¸ª
+2025-10-14 16:15:09.165 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ—¥è®°ç®¡ç†å™¨åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.166 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - æ‰€æœ‰ç»„ä»¶åˆå§‹åŒ–å®Œæˆ
+2025-10-14 16:15:09.831 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å…¨å±€å¿«æ·é”®æ³¨å†Œå®Œæˆï¼Œå¿«æ·é”®: CAPS_LOCK
+2025-10-14 16:15:09.831 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - CapsWriter ç‹¬ç«‹å®¢æˆ·ç«¯å¯åŠ¨æˆåŠŸ
+2025-10-14 16:15:49.834 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:15:49.835 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å¼€å§‹è¿ç»­å½•éŸ³
+2025-10-14 16:15:50.214 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:15:50.269 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.270 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.270 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.292 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.293 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.294 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:50.853 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00227514, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.854 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750854
+2025-10-14 16:15:50.854 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00320256, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.855 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750855
+2025-10-14 16:15:50.856 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00300056, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.856 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750856
+2025-10-14 16:15:50.890 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00388124, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.891 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750891
+2025-10-14 16:15:50.893 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00457916, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.894 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750894
+2025-10-14 16:15:50.894 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00556958, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.894 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750894
+2025-10-14 16:15:50.918 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00545754, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.919 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750919
+2025-10-14 16:15:50.921 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00487211, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.921 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750921
+2025-10-14 16:15:50.923 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00416092, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.923 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750923
+2025-10-14 16:15:50.948 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00270927, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.949 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750949
+2025-10-14 16:15:50.950 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00258782, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.950 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750950
+2025-10-14 16:15:50.952 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00155048, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:50.952 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429750952
+2025-10-14 16:15:51.017 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00134214, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.018 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751018
+2025-10-14 16:15:51.041 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00318422, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.041 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751041
+2025-10-14 16:15:51.042 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00370637, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.043 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751043
+2025-10-14 16:15:51.043 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00197348, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.043 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751043
+2025-10-14 16:15:51.080 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00175520, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.080 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751080
+2025-10-14 16:15:51.081 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00145492, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.081 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751081
+2025-10-14 16:15:51.082 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00118960, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.083 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751083
+2025-10-14 16:15:51.106 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00128778, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.106 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751106
+2025-10-14 16:15:51.108 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00159918, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.108 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751108
+2025-10-14 16:15:51.130 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00152973, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.131 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751131
+2025-10-14 16:15:51.132 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00127878, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.132 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751132
+2025-10-14 16:15:51.134 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00146317, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.134 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751134
+2025-10-14 16:15:51.167 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00151639, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.167 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751167
+2025-10-14 16:15:51.168 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00124105, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:51.168 [Thread-7] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429751168
+2025-10-14 16:15:51.671 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - è·å–æ‰€æœ‰éŸ³é¢‘æ•°æ®: 0 å­—èŠ‚ (0 æ ·æœ¬)
+2025-10-14 16:15:51.672 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è·å–æœ€ç»ˆéŸ³é¢‘æ•°æ®: 0 å­—èŠ‚
+2025-10-14 16:15:51.720 [Thread-7] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop ended
+2025-10-14 16:15:51.721 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Stopped continuous recording
+2025-10-14 16:15:51.722 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - åœæ­¢å½•éŸ³
+2025-10-14 16:15:54.648 [JavaFX Application Thread] INFO  com.capswriter.audio.AudioProcessor - Started continuous recording with silence detection
+2025-10-14 16:15:54.650 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - å¼€å§‹è¿ç»­å½•éŸ³
+2025-10-14 16:15:54.730 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - Continuous recording loop started
+2025-10-14 16:15:54.783 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:54.784 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:54.787 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:54.809 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:54.810 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:54.811 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.1s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:55.813 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00152942, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.814 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755814
+2025-10-14 16:15:55.815 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00204926, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.816 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755816
+2025-10-14 16:15:55.816 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00132116, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.816 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755816
+2025-10-14 16:15:55.839 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00265982, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.840 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755840
+2025-10-14 16:15:55.841 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00327447, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.841 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755841
+2025-10-14 16:15:55.842 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00450135, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.842 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755842
+2025-10-14 16:15:55.875 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00542715, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.875 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755875
+2025-10-14 16:15:55.876 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00743764, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.876 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755876
+2025-10-14 16:15:55.876 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00890869, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.877 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755877
+2025-10-14 16:15:55.898 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00851208, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.898 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755898
+2025-10-14 16:15:55.900 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00846321, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.900 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755900
+2025-10-14 16:15:55.901 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00735176, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.901 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755901
+2025-10-14 16:15:55.935 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00684540, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.935 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755935
+2025-10-14 16:15:55.936 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00640211, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.936 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755936
+2025-10-14 16:15:55.936 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00748311, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.937 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755937
+2025-10-14 16:15:55.959 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00915180, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.959 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755959
+2025-10-14 16:15:55.960 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00832574, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.960 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755960
+2025-10-14 16:15:55.961 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00664859, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.961 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755961
+2025-10-14 16:15:55.995 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00615252, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.996 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755996
+2025-10-14 16:15:55.996 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00493364, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.996 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755996
+2025-10-14 16:15:55.997 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00392268, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:55.997 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429755997
+2025-10-14 16:15:56.030 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00237697, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.031 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756031
+2025-10-14 16:15:56.031 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00127159, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.032 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756032
+2025-10-14 16:15:56.032 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00137901, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.033 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756033
+2025-10-14 16:15:56.066 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00132179, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.068 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756068
+2025-10-14 16:15:56.069 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00188520, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.070 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756070
+2025-10-14 16:15:56.070 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00281744, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.070 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756070
+2025-10-14 16:15:56.093 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00254546, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.093 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756093
+2025-10-14 16:15:56.094 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00286920, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.094 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756094
+2025-10-14 16:15:56.094 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00241137, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.095 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756095
+2025-10-14 16:15:56.118 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00269347, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.118 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756118
+2025-10-14 16:15:56.119 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00274402, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.120 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756120
+2025-10-14 16:15:56.121 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00271039, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.121 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756121
+2025-10-14 16:15:56.155 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00192579, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.155 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756155
+2025-10-14 16:15:56.156 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00185365, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.156 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756156
+2025-10-14 16:15:56.158 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00150764, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.158 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756158
+2025-10-14 16:15:56.179 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00103360, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.180 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756180
+2025-10-14 16:15:56.181 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00108812, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.181 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756181
+2025-10-14 16:15:56.213 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00112062, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:56.214 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429756214
+2025-10-14 16:15:57.032 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ¯ è§¦å‘éŸ³é¢‘å¤„ç†: hasSound=true, silenceDuration=818ms, segmentDuration=2302ms
+2025-10-14 16:15:57.033 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸµ å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 217024 å­—èŠ‚, æ—¶é•¿: 2.30ç§’, é™éŸ³æ—¶é•¿: 0.82ç§’
+2025-10-14 16:15:57.033 [Thread-8] INFO  c.capswriter.client.StandaloneClient - å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 217024 å­—èŠ‚
+2025-10-14 16:15:57.038 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 217024 bytes audio data
+2025-10-14 16:15:57.039 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:15:57.040 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.041 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.048 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 217024 bytes -> 72340 bytes
+2025-10-14 16:15:57.049 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 36170 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:15:57.062 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.063 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.064 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.077 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=36170
+2025-10-14 16:15:57.100 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.101 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.104 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.117 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.119 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.120 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:15:57.381 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·å¤„ç†: 'ä½ å¥½' -> 'ä½ å¥½ã€‚'
+2025-10-14 16:15:57.381 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'ä½ å¥½ã€‚'
+2025-10-14 16:15:57.382 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ä½ å¥½ã€‚'
+2025-10-14 16:15:57.385 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯†åˆ«ç»“æœ: ä½ å¥½ã€‚ (ç½®ä¿¡åº¦: 1.000)
+2025-10-14 16:15:57.785 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - è®°å½•åˆ°é€šç”¨æ—¥è®°: diary\2025\10\2025-10-14.md
+2025-10-14 16:15:59.869 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00108291, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.869 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759869
+2025-10-14 16:15:59.870 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00151605, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.870 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759870
+2025-10-14 16:15:59.902 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00193547, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.903 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759903
+2025-10-14 16:15:59.903 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00191898, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.903 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759903
+2025-10-14 16:15:59.904 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00162548, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.904 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759904
+2025-10-14 16:15:59.937 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00172455, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.937 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759937
+2025-10-14 16:15:59.938 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00188088, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.938 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759938
+2025-10-14 16:15:59.938 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00270254, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.938 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759938
+2025-10-14 16:15:59.959 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00340843, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.959 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759959
+2025-10-14 16:15:59.960 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00333382, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.960 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759960
+2025-10-14 16:15:59.960 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00388122, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.960 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759960
+2025-10-14 16:15:59.993 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00355948, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.993 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759993
+2025-10-14 16:15:59.994 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00282717, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.994 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759994
+2025-10-14 16:15:59.994 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00228595, é˜ˆå€¼=0.00100000
+2025-10-14 16:15:59.994 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429759994
+2025-10-14 16:16:00.029 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00167602, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.029 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760029
+2025-10-14 16:16:00.030 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00159829, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.030 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760030
+2025-10-14 16:16:00.030 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00117520, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.030 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760030
+2025-10-14 16:16:00.066 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00093827, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.066 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00175684, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.068 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760068
+2025-10-14 16:16:00.069 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00291061, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.069 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760069
+2025-10-14 16:16:00.092 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00467025, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.093 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760093
+2025-10-14 16:16:00.093 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00506783, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.094 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760094
+2025-10-14 16:16:00.094 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00623288, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.094 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760094
+2025-10-14 16:16:00.119 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00557403, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.119 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760119
+2025-10-14 16:16:00.120 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00537298, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.120 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760120
+2025-10-14 16:16:00.121 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00454500, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.121 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760121
+2025-10-14 16:16:00.155 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00512380, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.156 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760156
+2025-10-14 16:16:00.157 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00487160, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.158 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760158
+2025-10-14 16:16:00.158 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00487055, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.158 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760158
+2025-10-14 16:16:00.180 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00410712, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.181 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760181
+2025-10-14 16:16:00.181 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00388171, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.182 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760182
+2025-10-14 16:16:00.183 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00376493, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.183 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760183
+2025-10-14 16:16:00.219 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00504995, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.219 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760219
+2025-10-14 16:16:00.220 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00575151, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.220 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760220
+2025-10-14 16:16:00.220 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00640640, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.220 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760220
+2025-10-14 16:16:00.242 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00634412, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.243 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760243
+2025-10-14 16:16:00.243 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00597750, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.244 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760244
+2025-10-14 16:16:00.244 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00611561, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.245 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760245
+2025-10-14 16:16:00.279 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00558468, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.280 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760280
+2025-10-14 16:16:00.280 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00431178, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.281 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760281
+2025-10-14 16:16:00.282 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00365356, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.282 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760282
+2025-10-14 16:16:00.314 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00367461, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.316 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760316
+2025-10-14 16:16:00.317 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00304568, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.318 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760318
+2025-10-14 16:16:00.318 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00306604, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.319 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760319
+2025-10-14 16:16:00.340 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00318007, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.341 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760341
+2025-10-14 16:16:00.343 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00286567, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.343 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760343
+2025-10-14 16:16:00.343 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00279734, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.343 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760343
+2025-10-14 16:16:00.375 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00269379, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.376 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760376
+2025-10-14 16:16:00.376 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00298925, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.376 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760376
+2025-10-14 16:16:00.377 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00220265, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.377 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760377
+2025-10-14 16:16:00.399 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00199166, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.399 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760399
+2025-10-14 16:16:00.400 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00190203, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.400 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760400
+2025-10-14 16:16:00.400 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00128742, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.401 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760401
+2025-10-14 16:16:00.434 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00127611, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.434 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760434
+2025-10-14 16:16:00.436 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00104817, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.437 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760437
+2025-10-14 16:16:00.462 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00133705, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.462 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760462
+2025-10-14 16:16:00.463 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00112146, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.463 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760463
+2025-10-14 16:16:00.528 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00107053, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.528 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760528
+2025-10-14 16:16:00.529 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00116970, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.529 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760529
+2025-10-14 16:16:00.529 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00126705, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.530 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760530
+2025-10-14 16:16:00.562 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00131394, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.562 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760562
+2025-10-14 16:16:00.563 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00155160, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.563 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760563
+2025-10-14 16:16:00.563 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00161810, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.563 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760563
+2025-10-14 16:16:00.599 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00186083, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.599 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760599
+2025-10-14 16:16:00.600 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00197240, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.600 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760600
+2025-10-14 16:16:00.601 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00189079, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.601 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760601
+2025-10-14 16:16:00.625 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00150824, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.625 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760625
+2025-10-14 16:16:00.626 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00131167, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.626 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760626
+2025-10-14 16:16:00.626 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00119284, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:00.626 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429760626
+2025-10-14 16:16:01.434 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ¯ è§¦å‘éŸ³é¢‘å¤„ç†: hasSound=true, silenceDuration=808ms, segmentDuration=4402ms
+2025-10-14 16:16:01.434 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸµ å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 423000 å­—èŠ‚, æ—¶é•¿: 4.40ç§’, é™éŸ³æ—¶é•¿: 0.81ç§’
+2025-10-14 16:16:01.434 [Thread-8] INFO  c.capswriter.client.StandaloneClient - å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 423000 å­—èŠ‚
+2025-10-14 16:16:01.434 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 423000 bytes audio data
+2025-10-14 16:16:01.435 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:16:01.435 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.435 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.441 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 423000 bytes -> 141000 bytes
+2025-10-14 16:16:01.442 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 70500 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:16:01.448 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=70500
+2025-10-14 16:16:01.468 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.469 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.470 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.493 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.494 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.495 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:01.683 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·å¤„ç†: 'ä½ åœ¨å¹²ä»€ä¹ˆ' -> 'ä½ åœ¨å¹²ä»€ä¹ˆï¼Ÿ'
+2025-10-14 16:16:01.683 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'ä½ åœ¨å¹²ä»€ä¹ˆï¼Ÿ'
+2025-10-14 16:16:01.683 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ä½ åœ¨å¹²ä»€ä¹ˆï¼Ÿ'
+2025-10-14 16:16:01.684 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯†åˆ«ç»“æœ: ä½ åœ¨å¹²ä»€ä¹ˆï¼Ÿ (ç½®ä¿¡åº¦: 1.000)
+2025-10-14 16:16:01.822 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - è®°å½•åˆ°é€šç”¨æ—¥è®°: diary\2025\10\2025-10-14.md
+2025-10-14 16:16:04.932 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00126901, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.932 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764932
+2025-10-14 16:16:04.959 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00125024, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.959 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764959
+2025-10-14 16:16:04.959 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00264850, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.960 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764960
+2025-10-14 16:16:04.991 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00482546, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.991 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764991
+2025-10-14 16:16:04.992 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00587069, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.992 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764992
+2025-10-14 16:16:04.992 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00598499, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:04.992 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429764992
+2025-10-14 16:16:05.037 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00522630, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.037 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765037
+2025-10-14 16:16:05.038 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00423467, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.038 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765038
+2025-10-14 16:16:05.038 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00443228, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.039 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765039
+2025-10-14 16:16:05.060 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00341267, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.060 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765060
+2025-10-14 16:16:05.061 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00373813, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.061 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765061
+2025-10-14 16:16:05.062 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00322024, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.062 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765062
+2025-10-14 16:16:05.096 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00353724, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.096 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765096
+2025-10-14 16:16:05.096 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00329770, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.097 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765097
+2025-10-14 16:16:05.097 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00422330, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.097 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765097
+2025-10-14 16:16:05.119 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00549659, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.119 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765119
+2025-10-14 16:16:05.120 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00608349, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.120 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765120
+2025-10-14 16:16:05.121 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00652640, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.122 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765122
+2025-10-14 16:16:05.148 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00640972, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.149 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765149
+2025-10-14 16:16:05.149 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00632541, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.150 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765150
+2025-10-14 16:16:05.150 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00619681, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.150 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765150
+2025-10-14 16:16:05.183 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00640724, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.183 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765183
+2025-10-14 16:16:05.184 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00438396, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.184 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765184
+2025-10-14 16:16:05.184 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00384667, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.184 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765184
+2025-10-14 16:16:05.208 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00371827, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.208 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765208
+2025-10-14 16:16:05.209 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00307413, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.209 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765209
+2025-10-14 16:16:05.209 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00211841, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.209 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765209
+2025-10-14 16:16:05.241 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00202128, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.241 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765241
+2025-10-14 16:16:05.242 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00212652, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.242 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765242
+2025-10-14 16:16:05.242 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00321398, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.242 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765242
+2025-10-14 16:16:05.278 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00478524, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.278 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765278
+2025-10-14 16:16:05.279 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00545693, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.279 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765279
+2025-10-14 16:16:05.279 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00608985, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.279 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765279
+2025-10-14 16:16:05.312 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00546145, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.313 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765313
+2025-10-14 16:16:05.313 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00522994, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.313 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765313
+2025-10-14 16:16:05.314 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00572091, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.314 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765314
+2025-10-14 16:16:05.339 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00544778, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.340 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765340
+2025-10-14 16:16:05.340 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00500148, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.341 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765341
+2025-10-14 16:16:05.341 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00445365, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.341 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765341
+2025-10-14 16:16:05.375 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00404245, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.375 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765375
+2025-10-14 16:16:05.375 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00382830, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.375 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765375
+2025-10-14 16:16:05.376 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00371386, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.376 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765376
+2025-10-14 16:16:05.398 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00412087, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.399 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765399
+2025-10-14 16:16:05.400 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00387747, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.400 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765400
+2025-10-14 16:16:05.401 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00410604, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.401 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765401
+2025-10-14 16:16:05.433 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00380456, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.434 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765434
+2025-10-14 16:16:05.434 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00438842, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.434 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765434
+2025-10-14 16:16:05.435 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00408591, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.435 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765435
+2025-10-14 16:16:05.466 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00457062, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.466 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765466
+2025-10-14 16:16:05.466 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00428256, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.466 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765466
+2025-10-14 16:16:05.468 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00450883, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.468 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765468
+2025-10-14 16:16:05.490 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00339474, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.490 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765490
+2025-10-14 16:16:05.490 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00401845, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.490 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765490
+2025-10-14 16:16:05.491 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00286195, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.491 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765491
+2025-10-14 16:16:05.534 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00255926, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.534 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765534
+2025-10-14 16:16:05.535 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00233602, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.535 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765535
+2025-10-14 16:16:05.535 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00261704, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.536 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765536
+2025-10-14 16:16:05.558 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00316634, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.558 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765558
+2025-10-14 16:16:05.559 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00315241, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.559 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765559
+2025-10-14 16:16:05.559 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00338184, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.559 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765559
+2025-10-14 16:16:05.590 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00226152, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.591 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765591
+2025-10-14 16:16:05.591 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00156308, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.591 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765591
+2025-10-14 16:16:05.592 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00196874, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.592 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765592
+2025-10-14 16:16:05.628 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00169663, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.628 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765628
+2025-10-14 16:16:05.629 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00167460, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.629 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765629
+2025-10-14 16:16:05.629 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00176908, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.630 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765630
+2025-10-14 16:16:05.651 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00151677, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.651 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765651
+2025-10-14 16:16:05.652 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00134637, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.652 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765652
+2025-10-14 16:16:05.652 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00251196, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.653 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765653
+2025-10-14 16:16:05.685 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00223324, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.686 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765686
+2025-10-14 16:16:05.686 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00217897, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.686 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765686
+2025-10-14 16:16:05.687 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00262483, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.687 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765687
+2025-10-14 16:16:05.708 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00254765, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.708 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765708
+2025-10-14 16:16:05.708 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00200207, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.709 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765709
+2025-10-14 16:16:05.709 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00246107, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.710 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765710
+2025-10-14 16:16:05.741 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00230096, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.741 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765741
+2025-10-14 16:16:05.742 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00216028, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.742 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765742
+2025-10-14 16:16:05.742 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00192625, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.743 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765743
+2025-10-14 16:16:05.787 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00218765, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.787 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765787
+2025-10-14 16:16:05.788 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00175547, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.788 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765788
+2025-10-14 16:16:05.789 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00191586, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.789 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765789
+2025-10-14 16:16:05.810 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00186566, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.810 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765810
+2025-10-14 16:16:05.812 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00196636, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.812 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765812
+2025-10-14 16:16:05.812 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00185681, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.813 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765813
+2025-10-14 16:16:05.848 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00168725, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.848 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765848
+2025-10-14 16:16:05.848 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00136362, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.848 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765848
+2025-10-14 16:16:05.850 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ”Š æ£€æµ‹åˆ°å£°éŸ³: èƒ½é‡=0.00119696, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:05.850 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ¤ æ›´æ–°å£°éŸ³æ—¶é—´: 1760429765850
+2025-10-14 16:16:06.653 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ¯ è§¦å‘éŸ³é¢‘å¤„ç†: hasSound=true, silenceDuration=803ms, segmentDuration=5219ms
+2025-10-14 16:16:06.654 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸµ å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 501000 å­—èŠ‚, æ—¶é•¿: 5.22ç§’, é™éŸ³æ—¶é•¿: 0.80ç§’
+2025-10-14 16:16:06.654 [Thread-8] INFO  c.capswriter.client.StandaloneClient - å¤„ç†éŸ³é¢‘ç‰‡æ®µ: 501000 å­—èŠ‚
+2025-10-14 16:16:06.655 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - SherpaOnnxRecognizer recognition: 501000 bytes audio data
+2025-10-14 16:16:06.655 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Converting audio from 48000Hz to 16000Hz
+2025-10-14 16:16:06.655 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.655 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.658 [ForkJoinPool.commonPool-worker-2] INFO  com.capswriter.audio.AudioProcessor - Audio conversion completed: 501000 bytes -> 167000 bytes
+2025-10-14 16:16:06.659 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Converted to float array: 83500 samples (from 48000Hz to 16000Hz)
+2025-10-14 16:16:06.664 [ForkJoinPool.commonPool-worker-2] DEBUG c.c.recognition.SherpaOnnxRecognizer - Accept audio waveform: sampleRate=16000, samples=83500
+2025-10-14 16:16:06.679 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.680 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.682 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.0s, é™éŸ³æ—¶é•¿=0.8s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.716 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.716 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.717 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.738 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.738 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.740 [Thread-8] INFO  com.capswriter.audio.AudioProcessor - ğŸ“Š å½•éŸ³çŠ¶æ€: æ€»æ—¶é•¿=0.1s, é™éŸ³æ—¶é•¿=0.9s, æœ‰å£°éŸ³=false
+2025-10-14 16:16:06.919 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - å®˜æ–¹æ ‡ç‚¹ç¬¦å·å¤„ç†: 'ä»Šå¤©å¤©æ°”æ€ä¹ˆæ ·' -> 'ä»Šå¤©å¤©æ°”æ€ä¹ˆæ ·ï¼Ÿ'
+2025-10-14 16:16:06.920 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Stream recognition result: 'ä»Šå¤©å¤©æ°”æ€ä¹ˆæ ·ï¼Ÿ'
+2025-10-14 16:16:06.920 [ForkJoinPool.commonPool-worker-2] INFO  c.c.recognition.SherpaOnnxRecognizer - Recognition completed successfully: 'ä»Šå¤©å¤©æ°”æ€ä¹ˆæ ·ï¼Ÿ'
+2025-10-14 16:16:06.921 [JavaFX Application Thread] INFO  c.capswriter.client.StandaloneClient - è¯†åˆ«ç»“æœ: ä»Šå¤©å¤©æ°”æ€ä¹ˆæ ·ï¼Ÿ (ç½®ä¿¡åº¦: 1.000)
+2025-10-14 16:16:07.045 [JavaFX Application Thread] DEBUG com.capswriter.diary.DiaryManager - è®°å½•åˆ°é€šç”¨æ—¥è®°: diary\2025\10\2025-10-14.md
+2025-10-14 16:16:10.032 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00002955, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.033 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00004829, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.034 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00003174, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.058 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00002893, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.059 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00003563, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.059 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00005530, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.092 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00003320, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.092 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00003342, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:10.092 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00002741, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.029 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001335, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.030 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001538, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.031 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001327, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.066 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001465, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.067 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001555, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.068 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001493, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.089 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001561, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.090 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001496, é˜ˆå€¼=0.00100000
+2025-10-14 16:16:20.090 [Thread-8] DEBUG com.capswriter.audio.AudioProcessor - ğŸ”‡ é™éŸ³çŠ¶æ€: èƒ½é‡=0.00001399, é˜ˆå€¼=0.00100000

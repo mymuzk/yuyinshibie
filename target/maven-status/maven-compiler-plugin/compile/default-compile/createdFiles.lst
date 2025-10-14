@@ -28,6 +28,7 @@ com\capswriter\diary\DiaryManager.class
 com\capswriter\recognition\SherpaOnnxRecognizer.class
 com\capswriter\SimpleGUI.class
 com\capswriter\text\TextFormatter.class
+com\capswriter\ui\UIUtils.class
 com\capswriter\client\StandaloneClient.class
 com\capswriter\SpeechRecognitionTest.class
 com\capswriter\text\HotWordProcessor.class

@@ -6,6 +6,7 @@ import com.capswriter.diary.DiaryManager;
 import com.capswriter.text.EnhancedHotWordProcessor;
 import com.capswriter.text.TextFormatter;
 import com.capswriter.recognition.SherpaOnnxRecognizer;
+import com.capswriter.ui.UIUtils;
 import com.github.kwhat.jnativehook.GlobalScreen;
 import com.github.kwhat.jnativehook.NativeHookException;
 import com.github.kwhat.jnativehook.keyboard.NativeKeyEvent;
@@ -80,6 +81,10 @@ public class StandaloneClient extends Application implements NativeKeyListener {
     @Override
     public void start(Stage primaryStage) throws Exception {
         this.primaryStage = primaryStage;
+        
+        // 初始化中文字体支持
+        UIUtils.initChineseFont();
+        logger.info("JavaFX中文字体初始化完成: {}", UIUtils.getCurrentChineseFontName());
         
         // 初始化组件
         initializeComponents();
@@ -204,7 +209,7 @@ public class StandaloneClient extends Application implements NativeKeyListener {
         
         // 应用标题
         Label titleLabel = new Label("CapsWriter Offline Client");
-        titleLabel.setFont(Font.font("Microsoft YaHei", FontWeight.BOLD, 18));
+        titleLabel.setFont(UIUtils.getChineseBoldFont(18));
         titleLabel.setTextFill(Color.WHITE);
         
         // 版本信息
@@ -290,7 +295,7 @@ public class StandaloneClient extends Application implements NativeKeyListener {
         connectionLabel.setTextFill(Color.WHITE);
         
         statusLabel = new Label("已就绪");
-        statusLabel.setFont(Font.font("Microsoft YaHei", FontWeight.BOLD, 14));
+        statusLabel.setFont(UIUtils.getChineseBoldFont(14));
         statusLabel.setTextFill(Color.rgb(76, 175, 80));
         
         // 录音状态
@@ -299,7 +304,7 @@ public class StandaloneClient extends Application implements NativeKeyListener {
         recordingStatusLabel.setTextFill(Color.WHITE);
         
         recordingLabel = new Label("待机");
-        recordingLabel.setFont(Font.font("Microsoft YaHei", FontWeight.BOLD, 14));
+        recordingLabel.setFont(UIUtils.getChineseBoldFont(14));
         recordingLabel.setTextFill(Color.rgb(76, 175, 80));
         
         statusArea.getChildren().addAll(
@@ -323,7 +328,7 @@ public class StandaloneClient extends Application implements NativeKeyListener {
         // 录音按钮
         recordButton = new Button("🎤 开始录音");
         recordButton.setPrefSize(200, 80);
-        recordButton.setFont(Font.font("Microsoft YaHei", FontWeight.BOLD, 16));
+        recordButton.setFont(UIUtils.getChineseBoldFont(16));
         recordButton.setStyle(
             "-fx-background-color: linear-gradient(to bottom, #4CAF50, #45a049); " +
             "-fx-text-fill: white; -fx-background-radius: 40; -fx-border-radius: 40; " +
@@ -366,13 +371,13 @@ public class StandaloneClient extends Application implements NativeKeyListener {
         
         // 标题
         Label resultTitle = new Label("📝 识别结果");
-        resultTitle.setFont(Font.font("Microsoft YaHei", FontWeight.BOLD, 16));
+        resultTitle.setFont(UIUtils.getChineseBoldFont(16));
         resultTitle.setTextFill(Color.WHITE);
         
         // 文本区域
         resultTextArea = new TextArea();
         resultTextArea.setPrefRowCount(8);
-        resultTextArea.setFont(Font.font("Microsoft YaHei", 14));
+        resultTextArea.setFont(UIUtils.getChineseFont(14));
         resultTextArea.setStyle(
             "-fx-background-color: rgba(255,255,255,0.9); -fx-text-fill: #333; " +
             "-fx-background-radius: 8; -fx-border-radius: 8; " +

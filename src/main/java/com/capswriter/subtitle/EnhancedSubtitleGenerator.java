@@ -6,6 +6,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
@@ -572,7 +573,7 @@ public class EnhancedSubtitleGenerator {
             srtContent.append(subtitle.toSrtFormat());
         }
         
-        Files.write(Paths.get(outputFile), srtContent.toString().getBytes());
+        Files.write(Paths.get(outputFile), srtContent.toString().getBytes(StandardCharsets.UTF_8));
         logger.info("SRT文件生成完成: {}", outputFile);
     }
 }
